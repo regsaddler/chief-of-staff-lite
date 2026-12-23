@@ -74,4 +74,10 @@ all four cases under each rule, and malformed input:
 python3 -I -B -S -m unittest discover -s tests -v
 ```
 
+## Related checks
+
+- [Boundary Snapshot](https://github.com/regsaddler/boundary-snapshot) · Two logs agree on all twelve counts. Why does one say yes and the other no?
+- [Consensus Is Not Evidence](https://github.com/regsaddler/consensus-is-not-evidence) · Independent reports? Follow five accounts of a bridge opening to find their shared source.
+- [Decision Diff](https://github.com/regsaddler/decision-diff) · The photo terms disappeared. Does the layout need another review?
+
 [Difference Theory](https://differencetheory.com/) · [MIT license](LICENSE) · [Security](SECURITY.md)
